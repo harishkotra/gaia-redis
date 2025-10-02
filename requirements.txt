@@ -1,0 +1,8 @@
+streamlit
+python-dotenv
+redis
+langchain-openai
+langchain-core
+redisvl
+pydantic
+ulid-py
